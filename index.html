@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>♡ VINOD BHAI 9X 𝐕𝐈𝐏♡︎</title>
+
+<style>
+html, body {
+    margin:0;
+    padding:0;
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    background:#000;
+    font-family:sans-serif;
+}
+
+/* ===== Background Website ===== */
+#homeSite {
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    border:none;
+    z-index:1;
+}
+
+/* ===== MOD Widget ===== */
+#widget {
+    position: fixed;
+    top: 150px;
+    left: 20px;
+    width: 190px;
+    background: rgba(10,10,10,0.98);
+    border: 3px solid #00ffff;
+    border-radius: 20px;
+    box-shadow: 0 0 25px #00ffff;
+    z-index: 999999;
+    padding: 15px;
+    text-align: center;
+    animation: borderGlow 4s infinite linear;
+    cursor: move;
+    user-select: none;
+    touch-action: none;
+}
+
+@keyframes borderGlow {
+    0% { border-color:#00ffff; box-shadow:0 0 15px #00ffff; }
+    33% { border-color:#ff00ff; box-shadow:0 0 15px #ff00ff; }
+    66% { border-color:#00ff00; box-shadow:0 0 15px #00ff00; }
+    100% { border-color:#00ffff; box-shadow:0 0 15px #00ffff; }
+}
+
+.header-tag {
+    background: linear-gradient(90deg,#00ffff,#ff00ff);
+    color:#000;
+    font-size:11px;
+    font-weight:900;
+    padding:6px;
+    border-radius:12px;
+    margin-bottom:15px;
+}
+
+input {
+    width:85%;
+    padding:10px;
+    margin-bottom:12px;
+    border-radius:10px;
+    border:1.5px solid #00ffff;
+    background:#000;
+    color:#00ff00;
+    text-align:center;
+    font-weight:bold;
+    outline:none;
+}
+
+button {
+    width:100%;
+    padding:10px;
+    background:#00ffff;
+    border:none;
+    color:#000;
+    font-weight:bold;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.tg-btn {
+    background:#0088cc!important;
+    color:#fff!important;
+    font-size:10px;
+    margin-bottom:10px;
+}
+
+#res {
+    font-size:38px;
+    font-weight:900;
+    margin:10px 0;
+    color:#fff;
+    text-shadow:0 0 15px #fff;
+}
+
+#timer {
+    color:#ff00ff;
+    font-weight:bold;
+    font-size:18px;
+}
+
+.hide { display:none; }
+</style>
+</head>
+
+<body onload="init()">
+
+<!-- Background Website -->
+<iframe id="homeSite"
+src="https://dkwin9.com/#/register?invitationCode=648721412769"
+allowfullscreen></iframe>
+
+<!-- MOD Widget -->
+<div id="widget">
+    <div class="header-tag" id="mod-name">LOADING...</div>
+
+    <div id="login-sec">
+        <button class="tg-btn" onclick="window.open('https://t.me/+bVh5nea8sr41NGU1')">
+            JOIN TELEGRAM
+        </button>
+        <input type="password" id="pass-inp" placeholder="PASSWORD">
+        <button onclick="login()">LOGIN HACK</button>
+    </div>
+
+    <div id="hack-sec" class="hide">
+        <div style="font-size:10px;color:#00ffff;">
+            PERIOD: <span id="p-num" style="color:#fff">----</span>
+        </div>
+        <div id="timer">00s</div>
+        <div id="res">READY</div>
+        <button class="tg-btn" style="width:80%;padding:5px;margin-top:10px;"
+        onclick="window.open('https://t.me/TRADER_FERDOUS_Official')">
+            CHANNEL
+        </button>
+    </div>
+</div>
+
+<script>
+const name = "♡ VINOD BHAI 9X 𝐕𝐈𝐏♡︎_VIP_MOD";
+const pass = "999";
+
+function init(){
+    document.getElementById("mod-name").innerText = name;
+    setupDrag();
+}
+
+function login(){
+    if(document.getElementById("pass-inp").value === pass){
+        document.getElementById("login-sec").classList.add("hide");
+        document.getElementById("hack-sec").classList.remove("hide");
+        startHack();
+    } else alert("WRONG PASSWORD!");
+}
+
+function startHack(){
+    setInterval(()=>{
+        const now = new Date();
+        const sec = now.getUTCSeconds();
+        const total = now.getUTCHours()*3600 + now.getUTCMinutes()*60 + sec;
+        const idx = Math.floor(total/30);
+        const date = now.getUTCFullYear() +
+            (now.getUTCMonth()+1).toString().padStart(2,'0') +
+            now.getUTCDate().toString().padStart(2,'0');
+
+        const period = date + "100" + (1001 + idx);
+        document.getElementById("p-num").innerText = period;
+        document.getElementById("timer").innerText = (30 - sec%30) + "s";
+
+        const last = parseInt(period.slice(-1));
+        const r = document.getElementById("res");
+
+        if([0,1,3,5,6,7].includes(last)){
+            r.innerText="BIG";
+            r.style.color="#ff3333";
+        } else {
+            r.innerText="SMALL";
+            r.style.color="#00ff44";
+        }
+    },1000);
+}
+
+function setupDrag(){
+    const w=document.getElementById("widget");
+    let x=0,y=0,dx=0,dy=0,drag=false;
+
+    w.addEventListener("pointerdown",e=>{
+        if(e.target.tagName==="INPUT"||e.target.tagName==="BUTTON")return;
+        drag=true; dx=e.clientX-x; dy=e.clientY-y;
+    });
+    document.addEventListener("pointermove",e=>{
+        if(!drag)return;
+        x=e.clientX-dx; y=e.clientY-dy;
+        w.style.transform=`translate(${x}px,${y}px)`;
+    });
+    document.addEventListener("pointerup",()=>drag=false);
+}
+</script>
+</body>
+</html>
